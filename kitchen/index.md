@@ -33,7 +33,7 @@ And much as the day began in the kitchen, it also ends here. Dishes are washed, 
 <div class="kitchen-grid">
 
   <div class="kitchen-entry">
-    <a href="/kitchen/back-roads.html">
+    <a href="/kitchen/back-roads-shortcut.html">
       <img src="/assets/images/tortillas.png">
       <h2>The Back Roads Shortcut</h2>
     </a>
